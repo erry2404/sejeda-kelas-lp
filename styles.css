@@ -389,7 +389,7 @@ summary:focus-visible {
   width: 100%;
   aspect-ratio: 4 / 4.4;
   object-fit: cover;
-  object-position: 50% 30%;
+  object-position: 62% 40%;
   border-radius: 22px;
   box-shadow: 0 24px 50px rgba(31, 58, 46, 0.18);
 }
@@ -661,8 +661,9 @@ summary:focus-visible {
 }
 .highlight-photo img {
   width: 100%;
-  aspect-ratio: 4 / 3.4;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: 70% 50%;
   border-radius: 16px;
 }
 .highlight h3 {
