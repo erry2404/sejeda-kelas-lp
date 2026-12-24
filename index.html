@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Speak to Impress, Not to Stress | SEJEDA BELAJAR Public Training</title>
+    <meta
+      name="description"
+      content="Public Training SEJEDA BELAJAR bersama Dina Alia. Public speaking praktis untuk pengaruh dan karier. Sabtu, 16 Januari 2027, 09.00–17.00 WIB di Griya Sejeda, Bantul. Small class, maksimal 12 peserta."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Speak to Impress, Not to Stress | SEJEDA BELAJAR" />
+    <meta
+      property="og:description"
+      content="Public speaking praktis bersama Dina Alia. Small class maksimal 12 peserta, 16 Januari 2027 di Griya Sejeda, Bantul."
+    />
+    <meta property="og:image" content="./assets/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="./fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <!-- Meta Pixel: isi Pixel ID di bawah ini (angka dari Meta Events Manager). Kosong = pixel nonaktif, tanpa error. -->
+    <script>
+      window.SEJEDA_META_PIXEL_ID = "";
+      (function () {
+        var id = String(window.SEJEDA_META_PIXEL_ID || "").trim();
+        if (!id) return;
+        !(function (f, b, e, v, n, t, s) {
+          if (f.fbq) return;
+          n = f.fbq = function () {
+            n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+          };
+          if (!f._fbq) f._fbq = n;
+          n.push = n;
+          n.loaded = !0;
+          n.version = "2.0";
+          n.queue = [];
+          t = b.createElement(e);
+          t.async = !0;
+          t.src = v;
+          s = b.getElementsByTagName(e)[0];
+          s.parentNode.insertBefore(t, s);
+        })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+        fbq("init", id);
+        fbq("track", "PageView");
+      })();
+    </script>
+  </head>
+  <body id="atas">
+    <a class="skip-link" href="#konten">Loncat ke konten</a>
+
+    <!-- ============ NAV ============ -->
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#atas">SEJEDA BELAJAR<span>Public Training</span></a>
+        <a class="btn btn-sm" href="#daftar">Daftar</a>
+      </div>
+    </header>
+
+    <!-- Pop-up konfirmasi pendaftaran (muncul di tengah layar setelah form terkirim) -->
+    <div class="reg-modal" id="reg-success" role="dialog" aria-modal="true" aria-labelledby="reg-success-title" hidden>
+      <div class="reg-modal-backdrop" data-close-modal></div>
+      <div class="reg-modal-card" tabindex="-1">
+        <button class="reg-modal-close" type="button" id="reg-modal-close" aria-label="Tutup" data-close-modal>&times;</button>
+        <div class="success-icon" aria-hidden="true">&#10003;</div>
+        <h2 id="reg-success-title">Pendaftaran Berhasil Diterima!</h2>
+        <p class="success-lead">
+          Terima kasih, <strong id="s-nama">kak</strong>. Email konfirmasi beserta detail pembayaran sedang dikirim ke
+          <strong id="s-email">email kamu</strong>. Kalau belum terlihat di Inbox, cek juga folder Spam/Promosi ya.
+        </p>
+
+        <div class="pay-box">
+          <p class="pay-title">Langkah berikutnya: transfer sesuai paket</p>
+          <p class="pay-paket">Paket: <strong id="s-paket">&mdash;</strong></p>
+          <p class="pay-nominal">Nominal transfer: <strong id="s-nominal">&mdash;</strong></p>
+          <div class="bank-box">
+            <p><strong>Bank BCA</strong></p>
+            <p class="bank-no">0373021099</p>
+            <p>a.n. Erry Kurniawati</p>
+            <button class="copy-btn" type="button" data-copy="0373021099">Salin nomor rekening</button>
+          </div>
+        </div>
+
+        <p class="success-note">Setelah transfer, kirim bukti pembayaran via WhatsApp agar kursimu langsung kami catat.</p>
+        <a
+          class="btn btn-wa"
+          id="wa-confirm"
+          href="https://wa.me/6281385301007?text=Halo%20SEJEDA%20BELAJAR%2C%20saya%20sudah%20mengisi%20form%20pendaftaran%20Public%20Training%20Speak%20to%20Impress%20(16%20Jan%202027)%20dan%20ingin%20konfirmasi%20pembayaran."
+          target="_blank"
+          rel="noopener noreferrer"
+          >Konfirmasi via WhatsApp</a
+        >
+        <button class="link-btn" type="button" id="reg-again">Daftar untuk peserta lain</button>
+      </div>
+    </div>
+
+    <main id="konten">
+      <!-- ============ SECTION 1: HERO ============ -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">SEJEDA BELAJAR &middot; PUBLIC TRAINING</p>
+            <h1 id="hero-title">Speak to Impress, <em>Not to Stress</em></h1>
+            <p class="hero-sub">Public Speaking Praktis untuk Pengaruh &amp; Karier Melesat</p>
+            <p class="hero-lead">
+              Bikin orang menyimak bicaramu sampai selesai&mdash;bukan sibuk melihat jam, sementara kamu sibuk menahan
+              deg-degan. Dalam 1 hari penuh praktik langsung di kelas intim (maks. 12 peserta), kamu akan belajar menata
+              gugup, menyusun pesan yang tajam, dan tampil meyakinkan di momen-momen paling menentukan.
+            </p>
+
+            <ul class="pills" aria-label="Informasi kelas">
+              <li>Sabtu, 16 Januari 2027 &middot; 09.00&ndash;17.00 WIB</li>
+              <li>Griya Sejeda, Bantul, Yogyakarta</li>
+              <li>Small Class, Maks. 12 Peserta</li>
+            </ul>
+
+            <a class="btn btn-lg" href="#daftar">Amankan Kursimu Sekarang &mdash; Mulai Rp825rb/org</a>
+
+            <div class="countdown" id="countdown" data-early-bird>
+              <span class="cd-label">Early Bird Rp850.000/orang berakhir dalam</span>
+              <span class="cd-timer" aria-live="off">
+                <span><b id="cd-days">00</b> hari</span>
+                <span><b id="cd-hours">00</b> jam</span>
+                <span><b id="cd-mins">00</b> mnt</span>
+                <span><b id="cd-secs">00</b> dtk</span>
+              </span>
+              <span class="cd-until">sampai 30 Desember 2026, 23.59 WIB</span>
+            </div>
+
+            <ul class="trust">
+              <li>Kelas intim, maksimal 12 peserta</li>
+              <li>Boleh ikut walau pemula &amp; masih sering grogi</li>
+              <li>Praktik langsung &amp; role play skenario nyata</li>
+              <li>Review rekaman Before&ndash;After di hari yang sama</li>
+            </ul>
+          </div>
+
+          <figure class="hero-photo">
+            <picture>
+              <source srcset="./assets/dina-speak.webp" type="image/webp" />
+              <img
+                src="./assets/dina-speak.jpg"
+                width="1152"
+                height="1084"
+                alt="Dina Alia berbicara bersama peserta dalam sesi kelas"
+                fetchpriority="high"
+              />
+            </picture>
+            <figcaption>Bersama Dina Alia</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 2: STORYTELLING ============ -->
+      <section class="band band-cream story" aria-labelledby="story-title">
+        <div class="read">
+          <h2 id="story-title">Materimu bagus. Tapi begitu giliran bicara, kok langsung <em>blank</em>?</h2>
+          <p>Pernah ada di situasi ini?</p>
+          <p>
+            Materi sudah kamu siapkan berhari-hari. Slide sudah rapi. Di kepala, semuanya terdengar jelas. Tapi begitu nama
+            kamu dipanggil, tatapan semua orang mengarah padamu, dan mic ada di tangan&mdash;tiba-tiba napas memendek,
+            suara mengecil, dan isi kepala seperti menguap begitu saja.
+          </p>
+          <p>
+            Akhirnya kamu bicara terlalu cepat karena ingin segera selesai. Keluar ruangan, baru kepikiran:
+            <em>&ldquo;Harusnya tadi aku bilang ini&hellip; harusnya tadi aku jawab begitu.&rdquo;</em>
+          </p>
+          <p class="story-strong">
+            Kalau kamu pernah merasakannya, tenang.
+            <strong>Itu bukan karena kamu kurang pintar, dan bukan berarti kamu tidak berbakat bicara di depan orang.</strong>
+          </p>
+          <p>
+            Berbicara dengan tenang, runtut, dan meyakinkan itu bukan bakat bawaan lahir. Ada polanya. Ada
+            tekniknya&mdash;mulai dari cara menenangkan pikiran sebelum naik panggung, merangkai kalimat agar langsung
+            <em>on point</em>, sampai mengolah suara dan bahasa tubuh supaya kehadiranmu terasa.
+          </p>
+          <p class="story-strong">
+            Kabar baiknya: <strong>semua itu bisa dilatih.</strong> Dan cara tercepat menguasainya bukan dengan menonton
+            teori berjam-jam, melainkan dengan berlatih langsung di ruang yang aman, ditemani praktisi yang tahu persis
+            cara memandumu.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 3: UNTUK SIAPA ============ -->
+      <section class="section" aria-labelledby="untuk-title">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 id="untuk-title">Dirancang khusus untuk 4 momen bicara yang tidak boleh asal lewat</h2>
+            <p class="sec-sub">
+              Entah kamu sedang menyiapkan panggung akademik atau langkah besar di karier, kelas ini membantu kamu tampil
+              siap saat taruhannya tinggi.
+            </p>
+          </div>
+          <div class="cards-4">
+            <article class="card">
+              <span class="num">01</span>
+              <h3>Seminar Proposal</h3>
+              <p>Menyusun alur paparan supaya gagasan penelitianmu terdengar jernih, runtut, dan mudah diikuti sejak menit pertama.</p>
+            </article>
+            <article class="card">
+              <span class="num">02</span>
+              <h3>Sidang Skripsi / Thesis</h3>
+              <p>Menjaga ketenangan saat dicecar pertanyaan, tidak gugup saat diuji, dan menyampaikan inti karyamu dengan mantap.</p>
+            </article>
+            <article class="card">
+              <span class="num">03</span>
+              <h3>Presentasi di Hadapan Klien</h3>
+              <p>
+                Menyampaikan pesan secara <em>on point</em> tanpa berputar-putar, agar klien menangkap nilai yang kamu
+                tawarkan dan yakin melangkah bersama.
+              </p>
+            </article>
+            <article class="card">
+              <span class="num">04</span>
+              <h3>Presentasi di Hadapan BOD</h3>
+              <p>
+                Membangun <em>executive presence</em>&mdash;tenang, terstruktur, dan berwibawa&mdash;saat berbicara langsung
+                di depan para pengambil keputusan.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 4: SEBELUM vs SESUDAH ============ -->
+      <section class="section section-soft" aria-labelledby="vs-title">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 id="vs-title">Isi sama, tapi cara menyampaikannya mengubah segalanya</h2>
+            <p class="sec-sub">
+              Sering kali audiens bukan menolak idemu&mdash;mereka hanya kesulitan menangkap intinya. Dengan struktur pesan
+              dan ketenangan yang tepat, begini bedanya saat kamu berbicara:
+            </p>
+          </div>
+
+          <div class="vs-list">
+            <div class="vs-item">
+              <h3 class="vs-label">Contoh 1 &middot; Saat Sidang Skripsi / Thesis</h3>
+              <div class="vs-pair">
+                <div class="vs-box before">
+                  <span class="badge badge-before">Sebelum</span>
+                  <p>
+                    &ldquo;Ehm, maaf sebelumnya Pak, Bu, saya agak grogi. Jadi penelitian saya ini sebenarnya berangkat dari
+                    banyak hal sih, terus kemarin sempat cari-cari data, intinya hasilnya lumayan berpengaruh begitu&hellip;&rdquo;
+                  </p>
+                </div>
+                <div class="vs-box after">
+                  <span class="badge badge-after">Sesudah</span>
+                  <p>
+                    &ldquo;Selamat pagi Bapak dan Ibu penguji. Penelitian ini menjawab satu pertanyaan utama: [inti masalah].
+                    Dari data yang saya olah, ada tiga temuan kunci yang ingin saya paparkan hari ini&mdash;pertama&hellip;&rdquo;
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="vs-item">
+              <h3 class="vs-label">Contoh 2 &middot; Saat Presentasi di Depan Klien</h3>
+              <div class="vs-pair">
+                <div class="vs-box before">
+                  <span class="badge badge-before">Sebelum</span>
+                  <p>
+                    &ldquo;Jadi fitur kami ada banyak sekali, Pak. Ada A, B, C, D&hellip; mungkin agak panjang ya, tapi
+                    mudah-mudahan bisa cocok sama kebutuhan perusahaan Bapak.&rdquo;
+                  </p>
+                </div>
+                <div class="vs-box after">
+                  <span class="badge badge-after">Sesudah</span>
+                  <p>
+                    &ldquo;Dari diskusi kita minggu lalu, tantangan terbesar tim Bapak ada di [masalah klien]. Hari ini saya
+                    bawa satu skema yang paling relevan untuk memangkas proses itu, dan begini cara kerjanya.&rdquo;
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="vs-item">
+              <h3 class="vs-label">Contoh 3 &middot; Saat Presentasi di Depan BOD</h3>
+              <div class="vs-pair">
+                <div class="vs-box before">
+                  <span class="badge badge-before">Sebelum</span>
+                  <p>
+                    &ldquo;Ini laporan Q4 kami, maaf datanya cukup banyak di slide. Mungkin saya bacakan dari tabel pertama
+                    dulu ya, dari bulan Oktober&hellip;&rdquo;
+                  </p>
+                </div>
+                <div class="vs-box after">
+                  <span class="badge badge-after">Sesudah</span>
+                  <p>
+                    &ldquo;Ada dua kabar utama dari Q4 yang perlu keputusan hari ini: satu pencapaian yang melampaui target,
+                    dan satu hambatan yang butuh persetujuan anggaran. Mari kita mulai dari poin pertama.&rdquo;
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-block">
+            <p>
+              Perubahan seperti ini bukan soal menghafal skrip, melainkan melatih struktur berpikir dan kendali diri saat
+              berbicara.
+            </p>
+            <a class="btn btn-lg" href="#daftar">Saya Mau Latihan Langsung &mdash; Daftar Sekarang</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 5: PENGAJAR ============ -->
+      <section class="section" aria-labelledby="trainer-title">
+        <div class="wrap trainer">
+          <figure class="trainer-photo">
+            <picture>
+              <source srcset="./assets/dina-portrait.webp" type="image/webp" />
+              <img src="./assets/dina-portrait.png" width="492" height="558" alt="Potret Dina Alia" loading="lazy" />
+            </picture>
+          </figure>
+          <div class="trainer-copy">
+            <p class="eyebrow">PENGAJAR KELAS</p>
+            <h2 id="trainer-title">Belajar langsung dari Dina Alia</h2>
+            <ul class="cred">
+              <li>Pengalaman 20 tahun</li>
+              <li>Penyiar radio dan televisi</li>
+              <li>Public speaking coach</li>
+              <li>Trainer ribuan audience</li>
+            </ul>
+            <p>
+              Oh ya, kenalan dulu dengan orang yang akan mendampingimu seharian penuh nanti: <strong>Dina Alia</strong>
+              (<a href="https://www.instagram.com/aliadina_aliadina/" target="_blank" rel="noopener noreferrer">@aliadina_aliadina</a>).
+            </p>
+            <p>
+              Dua puluh tahun di dunia penyiaran berarti dua puluh tahun berhadapan dengan tantangan komunikasi yang paling
+              jujur: bagaimana membuat pendengar betah menyimak hanya lewat suara, kejernihan pesan, dan kendali
+              ritme&mdash;tanpa bisa bersembunyi di balik slide yang ramai.
+            </p>
+            <p>
+              Di kelas ini, Dina tidak akan membanjirimu dengan teori yang sulit dipraktikkan. Ia akan membimbingmu secara
+              praktis dan personal: dari menaklukkan grogi di detik-detik awal, merapikan alur pikiran, hingga menemukan
+              gaya bicara yang terasa paling autentik buat dirimu sendiri&mdash;siap dibawa ke ruang sidang, rapat klien,
+              maupun forum pimpinan.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 6: 5 MODUL ============ -->
+      <section class="section section-soft" aria-labelledby="modul-title">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <h2 id="modul-title">5 Modul Praktis, 1 Hari Penuh Latihan</h2>
+            <p class="sec-sub">
+              Bukan kelas duduk manis sambil mencatat. Setiap modul dirancang agar kamu langsung mencoba, merasakan
+              bedanya, dan pulang dengan kebiasaan bicara yang baru.
+            </p>
+          </div>
+          <ol class="modules">
+            <li>
+              <span class="step" aria-hidden="true">1</span>
+              <div>
+                <h3>Menaklukkan Demam Panggung</h3>
+                <p>Membangun mindset percaya diri dan cara praktis meredakan gugup, supaya grogi tidak lagi mengambil alih begitu kamu mulai berbicara.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step" aria-hidden="true">2</span>
+              <div>
+                <h3>Pikiran Terstruktur &amp; <em>On Point</em></h3>
+                <p>Merangkai isi kepala menjadi alur yang runtut, ringkas, dan mudah ditangkap&mdash;tidak lagi melebar ke mana-mana saat waktu terbatas.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step" aria-hidden="true">3</span>
+              <div>
+                <h3>Suara, Bahasa Tubuh &amp; <em>Executive Presence</em></h3>
+                <p>
+                  Melatih intonasi, jeda, artikulasi, gestur, dan kehadiran diri yang tenang sehingga audiens mendengarkan
+                  bukan hanya apa yang kamu katakan, tapi juga caramu membawakannya.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step" aria-hidden="true">4</span>
+              <div>
+                <h3><em>Role Play</em> Skenario Nyata</h3>
+                <p>Berlatih langsung pada situasi berisiko tinggi yang paling dekat dengan kebutuhanmu&mdash;sidang, presentasi klien, atau paparan di depan pimpinan.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step" aria-hidden="true">5</span>
+              <div>
+                <h3><em>Action Blueprint</em> &amp; Gaya Bicara Pribadi</h3>
+                <p>Menemukan gaya bicaramu sendiri (tanpa harus meniru orang lain) dan menyusun rencana latihan lanjutan agar peningkatanmu tidak berhenti di ruang kelas.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="highlight">
+            <figure class="highlight-photo">
+              <picture>
+                <source srcset="./assets/dina-class.webp" type="image/webp" />
+                <img src="./assets/dina-class.jpg" width="1152" height="1060" alt="Dina Alia mendampingi peserta dalam sesi kelas" loading="lazy" />
+              </picture>
+            </figure>
+            <div class="highlight-copy">
+              <p class="eyebrow light">Yang Membuat Kelas Ini Benar-Benar Berbeda</p>
+              <h3>Praktik Langsung &amp; Review Rekaman <em>Before&ndash;After</em></h3>
+              <p>
+                Di kelas ini, kamu tidak hanya menebak-nebak apakah caramu berbicara sudah membaik. Kamu akan berlatih
+                langsung, direkam, lalu melihat sendiri perbandingan <em>Before&ndash;After</em>-mu bersama umpan balik
+                langsung dari Dina Alia.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 7: TRANSFORMASI ============ -->
+      <section class="section" aria-labelledby="hasil-title">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 id="hasil-title">Setelah pulang dari kelas ini, kamu akan&hellip;</h2>
+          </div>
+          <div class="cards-4 outcomes">
+            <article class="card">
+              <span class="num">1</span>
+              <h3>Lebih tenang menghadapi demam panggung</h3>
+              <p>Gugup mungkin masih sesekali mampir, tapi kamu tahu persis cara mengendalikannya&mdash;bukan malah dikendalikan olehnya.</p>
+            </article>
+            <article class="card">
+              <span class="num">2</span>
+              <h3>Berbicara lebih runtut dan langsung ke inti</h3>
+              <p>Kamu punya kerangka berpikir yang jelas, sehingga tidak bingung harus mulai dari mana dan tidak berputar-putar saat ditanya mendadak.</p>
+            </article>
+            <article class="card">
+              <span class="num">3</span>
+              <h3>Tampil lebih meyakinkan dengan gaya bicaramu sendiri</h3>
+              <p>Suara, tatapan, dan bahasa tubuhmu selaras dengan pesanmu&mdash;terasa natural, tidak dibuat-buat, tapi tetap berwibawa.</p>
+            </article>
+            <article class="card">
+              <span class="num">4</span>
+              <h3>Pulang membawa <em>action blueprint</em> yang siap dipakai</h3>
+              <p>Bukan sekadar semangat sesaat di hari pelatihan, melainkan panduan latihan yang bisa langsung kamu terapkan di sidang, meeting klien, atau presentasi berikutnya.</p>
+            </article>
+          </div>
+          <div class="cta-block">
+            <a class="btn btn-lg" href="#daftar">Amankan Kursimu untuk 16 Januari 2027</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 8: GRIYA SEJEDA ============ -->
+      <section class="band band-green venue" aria-labelledby="venue-title">
+        <div class="read">
+          <p class="eyebrow light">GRIYA SEJEDA &middot; BANTUL</p>
+          <h2 id="venue-title">Ruang belajar yang teduh, intim, dan aman untuk berlatih</h2>
+          <p>
+            Belajar <em>public speaking</em> di ruangan besar berisi puluhan orang sering kali hanya membuatmu jadi
+            pendengar pasif&mdash;takut salah, enggan angkat tangan, dan pulang tanpa pernah benar-benar mencoba.
+          </p>
+          <p>
+            Karena itu, <strong>SEJEDA BELAJAR</strong> sengaja membatasi kelas ini <strong>maksimal 12 peserta saja</strong>.
+            Di suasana yang hangat dan tenang di <strong>Griya Sejeda (Demakan, Gadingsari, Sanden, Bantul, Yogyakarta)</strong>,
+            setiap peserta punya panggung yang cukup untuk praktik, ruang aman untuk mencoba dan keliru dulu, serta
+            perhatian penuh dari pengajar.
+          </p>
+          <p class="venue-close">Karena sebelum tampil di panggung yang sesungguhnya, kamu butuh tempat latihan yang membuatmu merasa didukung.</p>
+          <!--
+            [SLOT FOTO ASLI GRIYA SEJEDA] Belum ada foto asli Griya Sejeda di workspace.
+            Jika mbak Erry mengirim foto, aktifkan blok ini:
+            <figure class="venue-photo"><img src="./assets/griya-sejeda.jpg" alt="Suasana Griya Sejeda, Demakan, Bantul" loading="lazy" /></figure>
+          -->
+        </div>
+      </section>
+
+      <!--
+        ============ SECTION 9: TESTIMONI / DOKUMENTASI (DISEMBUNYIKAN) ============
+        Aktifkan hanya jika sudah ada testimoni/foto dokumentasi ASLI. Jangan isi dengan kutipan atau angka karangan.
+        Cara aktifkan: hapus atribut hidden pada <section> di bawah, lalu isi kartu dengan testimoni asli.
+      -->
+      <section class="section" id="testimoni" aria-labelledby="testi-title" hidden>
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 id="testi-title">Kata mereka</h2>
+          </div>
+          <div class="cards-3">
+            <!-- <article class="card"><p>[Testimoni asli 1]</p></article> -->
+            <!-- <article class="card"><p>[Testimoni asli 2]</p></article> -->
+            <!-- <article class="card"><p>[Testimoni asli 3]</p></article> -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 10: INVESTASI ============ -->
+      <section class="section section-soft" id="investasi" aria-labelledby="harga-title">
+        <div class="wrap">
+          <div class="sec-head center">
+            <h2 id="harga-title">Pilih Paket &amp; Amankan Kursimu</h2>
+            <p class="sec-sub">
+              Kuota dibatasi <strong>maksimal 12 peserta</strong> agar setiap orang mendapat porsi praktik dan umpan balik
+              yang optimal.
+            </p>
+          </div>
+
+          <div class="prices">
+            <article class="price featured" data-early-bird>
+              <span class="price-badge">Berlaku s.d. 30 Des 2026</span>
+              <h3>Early Bird</h3>
+              <p class="amount"><strong>Rp850.000</strong> <span>/ orang</span></p>
+              <p class="price-desc">Berlaku hingga <strong>30 Desember 2026, 23.59 WIB</strong></p>
+              <p class="price-desc">
+                Termasuk 1 hari penuh pelatihan (5 modul), praktik langsung, <em>role play</em>, dan review rekaman
+                <em>Before&ndash;After</em>.
+              </p>
+              <a class="btn" href="#daftar" data-paket="early">Daftar Early Bird</a>
+            </article>
+
+            <article class="price featured-gold">
+              <span class="price-badge gold">Paling Hemat &mdash; Rp825rb/org</span>
+              <h3>Couple / Duo</h3>
+              <p class="amount"><strong>Rp1.650.000</strong> <span>untuk berdua</span></p>
+              <p class="price-desc"><em>Setara Rp825.000/orang</em></p>
+              <p class="price-desc">Cocok untuk daftar bareng rekan kerja, teman seperjuangan skripsi/tesis, atau pasangan.</p>
+              <p class="price-desc">Termasuk semua fasilitas pelatihan untuk 2 peserta.</p>
+              <a class="btn" href="#daftar" data-paket="couple">Daftar Berdua</a>
+            </article>
+
+            <article class="price">
+              <h3>Normal</h3>
+              <p class="amount"><strong>Rp1.250.000</strong> <span>/ orang</span></p>
+              <p class="price-desc">Tarif reguler per peserta setelah periode Early Bird berakhir.</p>
+              <p class="price-desc">Termasuk semua fasilitas pelatihan 1 hari penuh.</p>
+              <a class="btn btn-outline" href="#daftar" data-paket="normal">Daftar Reguler</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FORM PENDAFTARAN NATIVE (tetap di LP) ============ -->
+      <section class="section" id="daftar" aria-labelledby="daftar-title">
+        <div class="wrap narrow">
+          <div class="reg-shell" id="form-daftar">
+            <div class="reg-head">
+              <p class="eyebrow">PENDAFTARAN</p>
+              <h2 id="daftar-title">Isi data pendaftaranmu</h2>
+              <p class="lead">Cukup 1 menit. Setelah dikirim, email konfirmasi beserta info pembayaran otomatis masuk ke emailmu.</p>
+            </div>
+
+            <form
+              class="reg-form"
+              id="reg-form"
+              action="https://docs.google.com/forms/d/e/1FAIpQLSdmRSHn8quMdemiNyfdR_L5MgIH6gv7_NyEgmokrG0rMrU1KA/formResponse"
+              method="POST"
+              novalidate
+            >
+              <div class="field">
+                <label for="f-nama">Nama Lengkap <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-nama" name="entry.421990606" type="text" autocomplete="name" placeholder="Nama lengkap kamu" required />
+                <p class="err" data-err-for="f-nama" hidden>Mohon isi nama lengkap kamu.</p>
+              </div>
+
+              <div class="field">
+                <label for="f-wa">Nomor WhatsApp Aktif <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-wa" name="entry.965406696" type="tel" inputmode="tel" autocomplete="tel" placeholder="Contoh: 081234567890" required />
+                <p class="err" data-err-for="f-wa" hidden>Mohon isi nomor WhatsApp yang aktif.</p>
+              </div>
+
+              <div class="field">
+                <label for="f-email">Email Aktif <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" name="entry.66595838" type="email" inputmode="email" autocomplete="email" placeholder="email@contoh.com" required />
+                <p class="hint">Email konfirmasi &amp; info pembayaran akan dikirim ke alamat ini.</p>
+                <p class="err" data-err-for="f-email" hidden>Mohon isi alamat email yang valid.</p>
+              </div>
+
+              <div class="field">
+                <label for="f-profesi">Profesi / Aktivitas Saat Ini <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-profesi" name="entry.1776795236" type="text" autocomplete="organization-title" placeholder="Contoh: Mahasiswa, Karyawan, Marketing" required />
+                <p class="err" data-err-for="f-profesi" hidden>Mohon isi profesi atau aktivitas kamu saat ini.</p>
+              </div>
+
+              <fieldset class="field paket-field">
+                <legend>Pilihan Paket Investasi <span class="req" aria-hidden="true">*</span></legend>
+                <div class="paket-options">
+                  <label class="paket-option" data-early-bird>
+                    <input type="radio" name="entry.57705296" value="Early Bird — Rp850.000/orang (s.d. 30 Des 2026)" required />
+                    <span class="paket-box">
+                      <strong>Early Bird</strong>
+                      <span>Rp850.000/orang &middot; s.d. 30 Des 2026</span>
+                    </span>
+                  </label>
+                  <label class="paket-option">
+                    <input type="radio" name="entry.57705296" value="Couple / Duo — Rp1.650.000 untuk berdua" />
+                    <span class="paket-box">
+                      <strong>Couple / Duo</strong>
+                      <span>Rp1.650.000 untuk berdua</span>
+                    </span>
+                  </label>
+                  <label class="paket-option">
+                    <input type="radio" name="entry.57705296" value="Normal — Rp1.250.000/orang" />
+                    <span class="paket-box">
+                      <strong>Normal</strong>
+                      <span>Rp1.250.000/orang</span>
+                    </span>
+                  </label>
+                </div>
+                <p class="err" data-err-for="paket" hidden>Mohon pilih salah satu paket.</p>
+              </fieldset>
+
+              <div class="field">
+                <label for="f-rekan">Jika memilih paket Couple/Duo, tulis Nama &amp; No. WA rekan Anda</label>
+                <input id="f-rekan" name="entry.1546916163" type="text" placeholder="Contoh: Sari — 0812xxxxxxx (opsional)" />
+              </div>
+
+              <div class="field">
+                <label for="f-tujuan">Kebutuhan / tujuan utama mengikuti kelas ini (misal: sidang skripsi/tesis, presentasi klien, BOD, dll.)</label>
+                <textarea id="f-tujuan" name="entry.1764948304" rows="3" placeholder="Ceritakan singkat kebutuhanmu (opsional)"></textarea>
+              </div>
+
+              <input type="hidden" name="fvv" value="1" />
+              <input type="hidden" name="pageHistory" value="0" />
+
+              <p class="err form-err" id="form-err" hidden></p>
+              <button class="btn btn-lg reg-submit" id="reg-submit" type="submit">Kirim Pendaftaran</button>
+              <p class="reg-note">Small class, maksimal 12 peserta &middot; Sabtu, 16 Januari 2027 &middot; Griya Sejeda, Bantul</p>
+            </form>
+          </div>
+
+          <!-- 3 Langkah Mengamankan Kursi -->
+          <div class="steps-box" id="alur">
+            <h3>3 Langkah Mudah Mengamankan Kursi</h3>
+            <ol class="steps">
+              <li>
+                <h4>Isi Formulir Pendaftaran</h4>
+                <p>Isi formulir pendaftaran singkat <a href="#daftar">di halaman ini</a>.</p>
+              </li>
+              <li>
+                <h4>Transfer Sesuai Paket</h4>
+                <p>Kirim pembayaran ke <strong>Bank BCA <span class="nowrap">0373021099</span> a.n. Erry Kurniawati</strong>.</p>
+                <button class="copy-btn" type="button" data-copy="0373021099">Salin Nomor Rekening</button>
+              </li>
+              <li>
+                <h4>Konfirmasi via WhatsApp</h4>
+                <p>
+                  Kirim bukti transfer ke WhatsApp
+                  <a href="https://wa.me/6281385301007" target="_blank" rel="noopener noreferrer" data-wa-contact>081385301007</a>
+                  lewat tombol yang muncul setelah formulir terkirim, agar kursimu langsung tercatat.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 11: FAQ ============ -->
+      <section class="section section-soft" id="faq" aria-labelledby="faq-title">
+        <div class="wrap narrow">
+          <div class="sec-head">
+            <h2 id="faq-title">Masih ragu? Ini jawaban untuk pertanyaan yang paling sering muncul</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Aku pemula banget dan gampang panik kalau disuruh bicara di depan orang. Boleh ikut?</summary>
+              <p>
+                Sangat boleh&mdash;justru kelas ini dirancang untuk kamu. Modul pertama langsung membahas cara menaklukkan
+                demam panggung dan membangun rasa percaya diri. Dengan format <em>small class</em> maksimal 12 peserta,
+                suasananya suportif dan jauh dari rasa terintimidasi.
+              </p>
+            </details>
+            <details>
+              <summary>Nanti ada praktik dan rekaman <em>Before&ndash;After</em>. Aku nggak bakal dibuat malu di depan peserta lain, kan?</summary>
+              <p>
+                Tidak sama sekali. Semua peserta datang dengan tujuan yang sama: sama-sama belajar dan bertumbuh. Sesi
+                praktik dan review rekaman dilakukan dengan pendekatan yang hangat dan membangun, supaya kamu bisa melihat
+                kemajuanmu sendiri secara konkret.
+              </p>
+            </details>
+            <details>
+              <summary>Apa bedanya kelas ini dengan seminar atau webinar <em>public speaking</em> biasa?</summary>
+              <p>
+                Di sini kamu tidak hanya duduk mendengarkan teori. Selama 1 hari penuh (09.00&ndash;17.00 WIB), kamu akan
+                melalui 5 modul praktis, <em>role play</em> skenario nyata sesuai kebutuhanmu, praktik langsung, hingga
+                review rekaman <em>Before&ndash;After</em> bersama Dina Alia.
+              </p>
+            </details>
+            <details>
+              <summary>Kenapa kuotanya hanya 12 peserta?</summary>
+              <p>
+                Supaya setiap peserta benar-benar kebagian waktu praktik, mendapat perhatian penuh, dan menerima umpan
+                balik personal dari pengajar&mdash;bukan sekadar jadi penonton.
+              </p>
+            </details>
+            <details>
+              <summary>Di mana tepatnya lokasi kelasnya?</summary>
+              <p>
+                Di <strong>Griya Sejeda, Demakan, Gadingsari, Sanden, Bantul, Yogyakarta</strong>&mdash;pada
+                <strong>Sabtu, 16 Januari 2027, pukul 09.00&ndash;17.00 WIB</strong>.
+                <a
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Griya+Sejeda+Demakan+Gadingsari+Sanden+Bantul+Yogyakarta"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Lihat di Google Maps</a
+                >
+              </p>
+            </details>
+            <details>
+              <summary>Bagaimana cara mendaftar paket Couple/Duo dan konfirmasi pembayaran?</summary>
+              <p>
+                Isi <a href="#daftar">formulir pendaftaran di halaman ini</a> (pilih paket Couple/Duo dan tulis nama serta
+                No. WA rekanmu), lakukan transfer sesuai paket ke <strong>Bank BCA 0373021099 a.n. Erry Kurniawati</strong>,
+                lalu konfirmasi via WhatsApp ke
+                <a href="https://wa.me/6281385301007" target="_blank" rel="noopener noreferrer" data-wa-contact>081385301007</a>.
+                Jika masih ada yang ingin ditanyakan sebelum mendaftar, kamu juga bisa chat langsung ke nomor WA tersebut.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 12: CLOSING ============ -->
+      <section class="closing" aria-labelledby="closing-title">
+        <div class="wrap narrow">
+          <div class="closing-box">
+            <h2 id="closing-title">Panggung besarmu berikutnya layak dibawakan dengan tenang</h2>
+            <p class="closing-lead">
+              Jangan tunggu sampai rasa gugup kembali menghalangi ide terbaikmu. Beri dirimu satu hari untuk berlatih
+              dengan terarah, dan pulang dengan cara bicara yang membuat orang menyimak.
+            </p>
+            <ul class="recap">
+              <li><strong>SEJEDA BELAJAR Public Training:</strong> <em>&ldquo;Speak to Impress, Not to Stress&rdquo;</em> bersama Dina Alia</li>
+              <li><strong>Sabtu, 16 Januari 2027</strong> &middot; 09.00&ndash;17.00 WIB</li>
+              <li><strong>Griya Sejeda</strong>, Demakan, Gadingsari, Sanden, Bantul, Yogyakarta</li>
+              <li><strong>Small class maks. 12 peserta</strong> &middot; 5 Modul Praktis &middot; Praktik &amp; Review Rekaman <em>Before&ndash;After</em></li>
+              <li data-early-bird><strong>Early Bird Rp850.000/orang</strong> berlaku s.d. <strong>30 Desember 2026, 23.59 WIB</strong> <span class="recap-note">(Couple/Duo Rp1.650.000 berdua &middot; Normal Rp1.250.000)</span></li>
+            </ul>
+            <div class="closing-actions">
+              <a class="btn btn-lg btn-gold" href="#daftar">Daftar Sekarang</a>
+              <a class="btn btn-lg btn-ghost" href="https://wa.me/6281385301007" target="_blank" rel="noopener noreferrer" data-wa-contact>Tanya Admin via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p><strong>SEJEDA BELAJAR</strong> &mdash; Public Training &middot; Griya Sejeda, Bantul, Yogyakarta &middot; WhatsApp <a href="https://wa.me/6281385301007" target="_blank" rel="noopener noreferrer" data-wa-contact>081385301007</a></p>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
